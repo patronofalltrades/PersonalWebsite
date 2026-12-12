@@ -1,5 +1,11 @@
 {
     "buildCommand": "npm run build",
     "outputDirectory": ".",
-    "framework": null
+    "framework": null,
+    "rewrites": [
+        {
+            "source": "/desktop/:path*",
+            "destination": "https://hanifarchives.vercel.app/desktop/:path*"
+        }
+    ]
 }
