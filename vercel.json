@@ -2,14 +2,23 @@
     "buildCommand": "npm run build",
     "outputDirectory": ".",
     "framework": null,
-    "rewrites": [
+    "routes": [
         {
-            "source": "/desktop",
-            "destination": "https://hanifarchives.vercel.app/desktop/index.html"
+            "src": "/(index\\.html)?$",
+            "dest": "https://hanifarchives.vercel.app/"
         },
         {
-            "source": "/desktop/:path(.*)",
-            "destination": "https://hanifarchives.vercel.app/desktop/:path"
-        }
+            "src": "/desktop$",
+            "dest": "https://hanifarchives.vercel.app/desktop/index.html"
+        },
+        {
+            "src": "/(desktop|_next|assets|draco|fonts|books|projects/amr)/(.*)$",
+            "dest": "https://hanifarchives.vercel.app/$1/$2"
+        },
+        {
+            "src": "/(cabinet|files|orbit|refine|projects/amr|Hanif_Ramadhan_Resume\\.pdf)/?$",
+            "dest": "https://hanifarchives.vercel.app/$1"
+        },
+        { "handle": "filesystem" }
     ]
 }
