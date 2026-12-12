@@ -4,8 +4,12 @@
     "framework": null,
     "rewrites": [
         {
-            "source": "/desktop/:path*",
-            "destination": "https://hanifarchives.vercel.app/desktop/:path*"
+            "source": "/desktop",
+            "destination": "https://hanifarchives.vercel.app/desktop/index.html"
+        },
+        {
+            "source": "/desktop/:path(.*)",
+            "destination": "https://hanifarchives.vercel.app/desktop/:path"
         }
     ]
 }
