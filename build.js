@@ -104,7 +104,7 @@ function buildProjects() {
         finalHtml = finalHtml.replace(/\{\{description\}\}/g, attributes.description || '');
         finalHtml = finalHtml.replace(/\{\{url_path\}\}/g, outputFilename);
         finalHtml = finalHtml.replace(/\{\{caseMeta\}\}/g, attributes.caseMeta || '');
-        finalHtml = finalHtml.replace(/\{\{backLink\}\}/g, attributes.backLink || 'index.html');
+        finalHtml = finalHtml.replace(/\{\{backLink\}\}/g, attributes.backLink || '/');
         finalHtml = finalHtml.replace(/\{\{filename\}\}/g, outputFilename);
         finalHtml = finalHtml.replace(/\{\{metrics\}\}/g, metricsHtml);
         finalHtml = finalHtml.replace(/\{\{tags\}\}/g, tagsHtml);

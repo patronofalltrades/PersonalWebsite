@@ -4,7 +4,7 @@ caseTitle: "LPDP Entrepreneurs Scholarship Mentoring"
 subtitle: "A pro-bono mentoring community dedicated to supporting Indonesian scholarship recipients and aspiring young entrepreneurs on their journey from idea to execution."
 description: "Pro-bono mentoring community for Indonesian youth aspiring to become entrepreneurs."
 caseMeta: "Mentor · Pro Bono · Indonesia"
-backLink: "index.html#projects"
+backLink: "/#projects"
 metrics:
   - value: "145+"
     label: "Members"

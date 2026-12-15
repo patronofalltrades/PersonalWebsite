@@ -4,7 +4,7 @@ caseTitle: "Asperio"
 subtitle: "Built an Indonesian industrial edtech startup from zero — upskilling manufacturing workers through VR and didactic solutions across Southeast Asia."
 description: "Built an Indonesian industrial edtech startup to $1M+ revenue across Southeast Asia."
 caseMeta: "Founder · Mar 2019 — Aug 2025 · Jakarta, Indonesia"
-backLink: "index.html#work"
+backLink: "/#work"
 metrics:
   - value: "$1M+"
     label: "Annual Revenue"

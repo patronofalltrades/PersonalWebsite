@@ -31,17 +31,17 @@ export function initCommandPalette(config = {}) {
 
     // Default commands if none provided
     const defaultCommands = [
-        { name: 'Home', icon: '🏠', action: () => window.location.hash = '#hero' },
-        { name: 'Now', icon: '📍', action: () => window.location.hash = '#now' },
-        { name: 'Education', icon: '🎓', action: () => window.location.hash = '#education' },
-        { name: 'Work', icon: '💼', action: () => window.location.hash = '#work' },
-        { name: 'Projects', icon: '🚀', action: () => window.location.hash = '#projects' },
-        { name: 'Shelf', icon: '📚', action: () => window.location.hash = '#shelf' },
-        { name: 'Connect', icon: '✉️', action: () => window.location.hash = '#connect' },
-        { name: 'Asperio', icon: '🏭', action: () => window.location.href = 'asperio.html' },
-        { name: 'Battery Research', icon: '🔋', action: () => window.location.href = 'battery-research.html' },
-        { name: 'AGV Patent', icon: '🤖', action: () => window.location.href = 'agv-patent.html' },
-        { name: 'INSEAD Product Games', icon: '🏆', action: () => window.location.href = 'insead-product-games.html' },
+        { name: 'Home', icon: '🏠', action: () => window.location.href = '/' },
+        { name: 'Now', icon: '📍', action: () => window.location.href = '/#now' },
+        { name: 'Education', icon: '🎓', action: () => window.location.href = '/#bio' },
+        { name: 'Work', icon: '💼', action: () => window.location.href = '/#work' },
+        { name: 'Projects', icon: '🚀', action: () => window.location.href = '/#projects' },
+        { name: 'Shelf', icon: '📚', action: () => window.location.href = '/desktop/#shelf' },
+        { name: 'Connect', icon: '✉️', action: () => window.location.href = '/#contact' },
+        { name: 'Asperio', icon: '🏭', action: () => window.location.href = '/asperio.html' },
+        { name: 'Battery Research', icon: '🔋', action: () => window.location.href = '/battery-research.html' },
+        { name: 'AGV Patent', icon: '🤖', action: () => window.location.href = '/agv-patent.html' },
+        { name: 'INSEAD Product Games', icon: '🏆', action: () => window.location.href = '/insead-product-games.html' },
     ];
 
     const allCommands = commands.length > 0 ? commands : defaultCommands;
