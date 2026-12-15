@@ -12,11 +12,16 @@
             "dest": "https://hanifarchives.vercel.app/desktop/index.html"
         },
         {
-            "src": "/(desktop|_next|assets|draco|fonts|books|projects/amr)/(.*)$",
+            "src": "/projects/driving/index\\.html$",
+            "status": 308,
+            "headers": { "Location": "/projects/driving/" }
+        },
+        {
+            "src": "/(desktop|_next|assets|draco|fonts|books|projects)/(.*)$",
             "dest": "https://hanifarchives.vercel.app/$1/$2"
         },
         {
-            "src": "/(cabinet|files|orbit|refine|projects/amr|projects/sealer|projects/city|Hanif_Ramadhan_Resume\\.pdf)/?$",
+            "src": "/(cabinet|files|orbit|refine|favicon\\.ico|Hanif_Ramadhan_Resume\\.pdf)/?$",
             "dest": "https://hanifarchives.vercel.app/$1"
         },
         { "handle": "filesystem" }

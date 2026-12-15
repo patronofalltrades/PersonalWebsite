@@ -4,7 +4,7 @@ caseTitle: "Research on the Effect of Nano Sn in Li<sub>4</sub>Ti<sub>5</sub>O<s
 subtitle: "Co-authored a peer-reviewed paper on improving lithium-ion battery anode performance using nanomaterials — published in the Suranaree Journal of Science and Technology."
 description: "Published research on nano-enhanced lithium-ion battery anodes in the Suranaree Journal of Science and Technology."
 caseMeta: "Published Research · Suranaree J. Sci. Technol. · Vol. 29, No. 2 · 2022"
-backLink: "index.html#projects"
+backLink: "/#projects"
 metrics:
   - value: '192.1 <span style="font-size: 0.5em; font-weight: 500;">mAh/g</span>'
     label: "Peak Capacity Achieved"

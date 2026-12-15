@@ -4,7 +4,7 @@ caseTitle: "Autonomous Guided Vehicle (AGV) Robot with Pocket Chassis"
 subtitle: "An Automated Guided Vehicle with Pocket Chassis Construction and Four Swerve Drive Motors — designed for flexible factory floor navigation."
 description: "Patent pending for an Automated Guided Vehicle with Pocket Chassis Construction and Four Swerve Drive Motors."
 caseMeta: "Patent Pending · Industrial Robotics"
-backLink: "index.html#projects"
+backLink: "/#projects"
 metrics:
   - value: "10cm"
     label: "Navigation Accuracy"

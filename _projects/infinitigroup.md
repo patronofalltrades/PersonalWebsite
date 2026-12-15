@@ -4,7 +4,7 @@ caseTitle: "Infinitigroup"
 subtitle: "My first role out of university: joining an industrial automation and robotics integrator and winning a Fortune 500 client in under six months."
 description: "Broke into industrial automation and won a Fortune 500 client in my first role."
 caseMeta: "Business Development · Oct 2018 — Mar 2019 · Jakarta, Indonesia"
-backLink: "index.html#work"
+backLink: "/#work"
 metrics:
   - value: "$125K"
     label: "Pilot Project"

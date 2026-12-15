@@ -4,7 +4,7 @@ caseTitle: "Building <em>GrabTrade</em> at 35,000 Feet"
 subtitle: "How Team Barcelona from IESE beat 85 global MBA competitors to design a B2B marketplace that could digitize Southeast Asia's $195B general trade market — the first IESE team ever to win in the competition's 9-year history."
 description: "How Team Barcelona from IESE beat 85 global MBA competitors to digitize Southeast Asia's $195B general trade market."
 caseMeta: "Grand Winner · INSEAD Product Games 9.0 · 2025"
-backLink: "index.html#projects"
+backLink: "/#projects"
 metrics:
   - value: "1st"
     label: "Grand Prize out of 85 teams"
