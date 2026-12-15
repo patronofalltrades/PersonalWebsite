@@ -16,7 +16,7 @@
             "dest": "https://hanifarchives.vercel.app/$1/$2"
         },
         {
-            "src": "/(cabinet|files|orbit|refine|projects/amr|projects/sealer|Hanif_Ramadhan_Resume\\.pdf)/?$",
+            "src": "/(cabinet|files|orbit|refine|projects/amr|projects/sealer|projects/city|Hanif_Ramadhan_Resume\\.pdf)/?$",
             "dest": "https://hanifarchives.vercel.app/$1"
         },
         { "handle": "filesystem" }
