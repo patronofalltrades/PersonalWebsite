@@ -14,7 +14,7 @@ function routeFor(path) {
 }
 
 test('project routes and their supporting files reach the archive', () => {
-    for (const slug of ['driving', 'sealer', 'amr', 'city']) {
+    for (const slug of ['driving', 'sealer', 'amr', 'city', 'camshaft']) {
         for (const suffix of ['', '/']) {
             const path = '/projects/' + slug + suffix;
             assert.equal(routeFor(path), 'https://hanifarchives.vercel.app' + path);
@@ -23,7 +23,19 @@ test('project routes and their supporting files reach the archive', () => {
     for (const path of ['/projects/driving/rig.webp', '/projects/amr/factory.glb', '/favicon.ico']) {
         assert.equal(routeFor(path), 'https://hanifarchives.vercel.app' + path);
     }
-    assert.equal(routeFor('/asperio.html'), null);
+});
+
+test('the Work stories and the inspection viewer use the same archive deployment', () => {
+    for (const path of [
+        '/stories', '/asperio.html', '/infinitigroup.html',
+        '/stories/asperio/file/', '/stories/infinitigroup/essay/',
+        '/stories/inspection.glb', '/stories/inspection-dent-1.webp', '/stories/camshaft.webp'
+    ]) {
+        assert.equal(routeFor(path), 'https://hanifarchives.vercel.app' + path);
+    }
+    assert.equal(routeFor('/stories/'), 'https://hanifarchives.vercel.app/stories/');
+    assert.equal(routeFor('/battery-research.html'), null);
+    assert.equal(routeFor('/posts/the-new-worlds-bottleneck.html'), null);
 });
 
 test('the old simulator error link recovers and nested 404s link to the site root', () => {
