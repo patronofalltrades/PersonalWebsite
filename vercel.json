@@ -17,11 +17,11 @@
             "headers": { "Location": "/projects/driving/" }
         },
         {
-            "src": "/(desktop|_next|assets|draco|fonts|books|projects)/(.*)$",
+            "src": "/(desktop|_next|assets|draco|fonts|books|projects|stories)/(.*)$",
             "dest": "https://hanifarchives.vercel.app/$1/$2"
         },
         {
-            "src": "/(cabinet|files|orbit|refine|favicon\\.ico|Hanif_Ramadhan_Resume\\.pdf)/?$",
+            "src": "/(cabinet|files|orbit|refine|stories|asperio\\.html|infinitigroup\\.html|favicon\\.ico|Hanif_Ramadhan_Resume\\.pdf)/?$",
             "dest": "https://hanifarchives.vercel.app/$1"
         },
         { "handle": "filesystem" }
