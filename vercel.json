@@ -8,6 +8,10 @@
             "dest": "https://hanifarchives.vercel.app/"
         },
         {
+            "src": "/index/?$",
+            "dest": "https://hanifarchives.vercel.app/archive-index"
+        },
+        {
             "src": "/desktop$",
             "dest": "https://hanifarchives.vercel.app/desktop/index.html"
         },

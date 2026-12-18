@@ -13,6 +13,15 @@ function routeFor(path) {
     }
 }
 
+test('the homepage and the direct Index link reach separate archive pages', () => {
+    for (const path of ['/', '/index.html']) {
+        assert.equal(routeFor(path), 'https://hanifarchives.vercel.app/');
+    }
+    for (const path of ['/index', '/index/']) {
+        assert.equal(routeFor(path), 'https://hanifarchives.vercel.app/archive-index');
+    }
+});
+
 test('project routes and their supporting files reach the archive', () => {
     for (const slug of ['driving', 'sealer', 'amr', 'city', 'camshaft']) {
         for (const suffix of ['', '/']) {
